@@ -138,6 +138,7 @@
 | **Forvo 粤语** | 母语者录音库，同一个词能听好几个人读 | https://zh.forvo.com/languages/yue/ |
 | **粤拼打字练习** | 装 Gboard/讯飞输入法开启粤拼，用打字巩固拼读 | 输入法设置内添加「粤语」 |
 | **jyutping.org** | 粤拼方案官方说明（含全部音节表） | https://jyutping.org/ |
+| **CantoneseTones** | 初学者可对照[普通话四声和粤语六调](https://cantonesetones.com/cantonese-tones-for-mandarin-speakers)，练听「史 si2 / 市 si5」的区别 | https://cantonesetones.com/yue |
 
 ## ✅ 本章自测（能做到就毕业）
 
